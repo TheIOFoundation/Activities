@@ -51,7 +51,7 @@
     * [01 - January](calendar/all-seasons/season-2027/01-january.md)
     * [02 - February](calendar/all-seasons/season-2027/02-february.md)
     * [03 - March](calendar/all-seasons/season-2027/03-march/README.md)
-      * [\[#TIOF\] TU Fellowship IETF 128](calendar/all-seasons/season-2027/03-march/tiof-tu-fellowship-ietf-128.md)
+      * [\[#IETF\] IETF 128](calendar/all-seasons/season-2027/03-march/ietf-ietf-126.md)
     * [04 - April](calendar/all-seasons/season-2027/04-april.md)
     * [05 - May](calendar/all-seasons/season-2027/05-may.md)
     * [06 - June](calendar/all-seasons/season-2027/06-june.md)
