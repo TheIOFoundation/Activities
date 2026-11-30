@@ -38,12 +38,12 @@ layout:
 {% column width="58.333333333333336%" %}
 ## About
 
-The IO Foundation, is seeking passionate and dedicated individuals to join our cohort of Fellows for the upcoming [Internet Engineering Task Force meeting (IETF 128)](../../season-2026/03-march/ietf-ietf-125.md), to be held in Shenzhen (China) from 6th to 12th March 2027.
+The IO Foundation, is seeking passionate and dedicated individuals to join our cohort of Fellows for the upcoming [Internet Engineering Task Force meeting (IETF 128)](../03-march/ietf-ietf-128.md), to be held in Shenzhen (China) from 6th to 12th March 2027.
 
 {% hint style="warning" %}
 ## NOTICE
 
-Please note that the **\[#TIOF] TU Fellowship IETF 2026** will run on slightly different dates than IETF 128.
+Please note that the **\[#TIOF] TU Fellowship IETF 2027** will run on slightly different dates than IETF 128.
 
 Check the [Timeline](tiof-tu-fellowship-ietf-128.md#timeline) below for more details.
 {% endhint %}
@@ -53,7 +53,7 @@ IETF meetings are a major, week-long gathering of Internet experts that happens 
 The Fellowship will include:
 
 * **Four preparation sessions (see** [#timeline](tiof-tu-fellowship-ietf-128.md#timeline "mention")**)**
-* **A Training Bytes session:** [**\[#TIOF\] Training Bytes 2026-03-13 SHENZHEN**](../../season-2026/03-march/tiof-training-bytes-2026-03-13-shenzhen-1.md)
+* **A Training Bytes session:** [**\[#TIOF\] Training Bytes 2026-03-05 KUALA LUMPUR**](../03-march/tiof-training-bytes-2027-03-05-kuala-lumpur.md)
 * **Attendance at the IETF 128 Hackathon and Meeting, which will be conducted from Saturday 6th to Friday 12th March 2026.**
 
 ### Why join this Fellowship?
@@ -64,19 +64,21 @@ As a Fellow, you'll be a member of a growing network of technologists working to
 {% endcolumn %}
 
 {% column width="41.666666666666664%" %}
-<p align="center"><a href="https://short.theiofoundation.org/tiof-tu-fellowship-ietf-125-registrationhrpage" class="button primary" data-icon="tickets">APPLY NOW</a></p>
+<p align="center"><a href="https://short.theiofoundation.org/TIOF-TU-Fellowship-IETF-128-registration" class="button primary" data-icon="tickets">APPLY NOW</a></p>
 
-<div align="center"><figure><img src="../../../../.gitbook/assets/[#TIOF] Comms [P] XXXX-XX-XX [#TIOF] TU Fellowship IETF 125 - QR Code HR Registration XXX v1.0.png" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="center"><figure><img src="../../../../.gitbook/assets/qr-code-212802_4096px.png" alt=""><figcaption></figcaption></figure></div>
 
 {% hint style="warning" %}
 ## **SUBMISSION DEADLINE**
 
-**THURSDAY, 06TH JANUARY**\
-**2026 - 23:59 (UTC+00)**<br>
+**WEDNESDAY, 06TH JANUARY**\
+**2027 - 23:59 (UTC+00)**<br>
 {% endhint %}
 
 {% hint style="info" %}
 ## LAUNCHING SESSION
+
+Join Our Launching Session Hybrid on  Wednesday, 13 January 2027
 
 <a class="button primary" data-icon="rocket-launch">REGISTER</a>
 
@@ -86,7 +88,7 @@ As a Fellow, you'll be a member of a growing network of technologists working to
 {% hint style="info" %}
 ## FELLOWSHIP ANNOUNCEMENT
 
-**SATURDAY, 8TH FEBRUARY 2026**
+**SATURDAY, 8TH FEBRUARY 2027**
 
 <a href="../../season-2026/02-february/tiof-tu-fellowship-ietf-125.md#cohort" class="button primary" data-icon="people-pants">Meet the Fellows</a>
 {% endhint %}
@@ -102,7 +104,7 @@ Open to _full-time Bachelor's and Post-Grad students_ as well as _Lecturers_ and
 {% hint style="info" %}
 ## RELATED EVENT
 
-[**\[#IETF\] IETF 125**](../../season-2026/03-march/ietf-ietf-125.md)
+[**\[#IETF\] IETF 128**](../03-march/ietf-ietf-128.md)
 {% endhint %}
 {% endcolumn %}
 {% endcolumns %}
