@@ -38,7 +38,7 @@ layout:
 {% column width="58.333333333333336%" %}
 ## About
 
-The IO Foundation, is seeking passionate and dedicated individuals to join our cohort of Fellows for the upcoming [Internet Engineering Task Force meeting (IETF 125)](../03-march/ietf-ietf-125.md), to be held in Shenzhen (China) from 6th to 12th March 2027.
+The IO Foundation, is seeking passionate and dedicated individuals to join our cohort of Fellows for the upcoming [Internet Engineering Task Force meeting (IETF 128)](../03-march/ietf-ietf-125.md), to be held in Shenzhen (China) from 6th to 12th March 2027.
 
 {% hint style="warning" %}
 ## NOTICE
@@ -54,7 +54,7 @@ The Fellowship will include:
 
 * **Four preparation sessions (see** [#timeline](tiof-tu-fellowship-ietf-128.md#timeline "mention")**)**
 * **A Training Bytes session:** [**\[#TIOF\] Training Bytes 2026-03-13 SHENZHEN**](../03-march/tiof-training-bytes-2026-03-13-shenzhen-1.md)
-* **Attendance at the IETF 125 Hackathon and Meeting, which will be conducted from Saturday 14th to Friday 20th March 2026.**
+* **Attendance at the IETF 128 Hackathon and Meeting, which will be conducted from Saturday 6th to Friday 12th March 2026.**
 
 ### Why join this Fellowship?
 
@@ -80,14 +80,13 @@ As a Fellow, you'll be a member of a growing network of technologists working to
 
 <a class="button primary" data-icon="rocket-launch">REGISTER</a>
 
-\
-<a href="https://short.theiofoundation.org/TIOF-TU-Fellowship-IETF-125-LaunchingRecording" class="button primary" data-icon="film">WATCH AGAIN</a>
+<br>
 {% endhint %}
 
 {% hint style="info" %}
 ## FELLOWSHIP ANNOUNCEMENT
 
-**MONDAY, 2ND FEBRUARY 2026**
+**SATURDAY, 8TH FEBRUARY 2026**
 
 <a href="../02-february/tiof-tu-fellowship-ietf-125.md#cohort" class="button primary" data-icon="people-pants">Meet the Fellows</a>
 {% endhint %}
@@ -156,11 +155,11 @@ Applicants must understand and abide by the following:
 {% hint style="success" %}
 ## CLARIFICATION
 
-You _**do not**_ need to live in Shenzhen or be a resident of China, you need to be in China during:
+You _**do not**_ need to live in Kuala Lumpur or be a resident of Malaysia, you need to be in Malaysia during:
 
-* Training Bytes: Friday 13th March 2026 (and all the Preparation Sessions, see [#timeline](tiof-tu-fellowship-ietf-128.md#timeline "mention"))
-* IETF Hackathon: Saturday 14th + Sunday 15th March 2026
-* IETF Meeting: Monday 16th to Friday 20th March 2026
+* Training Bytes: Friday 5th March 2026 (and all the Preparation Sessions, see [#timeline](tiof-tu-fellowship-ietf-128.md#timeline "mention"))
+* IETF Hackathon: Saturday 6th + Sunday 7th March 2027
+* IETF Meeting: Monday 8th to Friday 12th March 2027
 {% endhint %}
 
 * [x] Ability to work independently and collaboratively in dynamic environments
@@ -335,7 +334,7 @@ Fellows who have successfully completed the [Fellowship Requirements](tiof-tu-fe
 {% hint style="warning" %}
 ## LIMITED SPOTS
 
-**APPLY BY: MONDAY, 25TH JANUARY 2026 23:59 (UTC+00)**   <a href="https://short.theiofoundation.org/tiof-tu-fellowship-ietf-125-registrationhrpage" class="button primary" data-icon="tickets">APPLY  NOW</a>
+**APPLY BY: WEDNESDAY, 6TH JANUARY 2027 23:59 (UTC+00)**   <a href="https://short.theiofoundation.org/tiof-tu-fellowship-ietf-125-registrationhrpage" class="button primary" data-icon="tickets">APPLY  NOW</a>
 {% endhint %}
 
 ## Cohort
@@ -356,7 +355,7 @@ The IO Foundation extends its deepest gratitude to our Sponsors and valued Partn
 {% column %}
 ### Partners
 
-<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><strong>Universitas Multimedia Nusantara (UMN)</strong></td><td></td><td><a href="../../../../.gitbook/assets/Universitas Multimedia Nusantara (UMN).png">Universitas Multimedia Nusantara (UMN).png</a></td></tr><tr><td>Would you like to partner with us in our Fellowships?</td><td><a href="mailto:Contact@TheIOFoundation.org">Reach out!</a></td><td><a href="../../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Card Partners CTA XXX v1.0.png">[TIOF] Comms [P] 0000-00-00 TIOF Card Partners CTA XXX v1.0.png</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td>Would you like to partner with us in our Fellowships?</td><td><a href="mailto:Contact@TheIOFoundation.org">Reach out!</a></td><td><a href="../../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Card Partners CTA XXX v1.0.png">[TIOF] Comms [P] 0000-00-00 TIOF Card Partners CTA XXX v1.0.png</a></td></tr></tbody></table>
 {% endcolumn %}
 {% endcolumns %}
 
