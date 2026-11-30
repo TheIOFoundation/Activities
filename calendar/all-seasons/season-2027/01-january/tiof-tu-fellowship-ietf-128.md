@@ -38,7 +38,7 @@ layout:
 {% column width="58.333333333333336%" %}
 ## About
 
-The IO Foundation, is seeking passionate and dedicated individuals to join our cohort of Fellows for the upcoming [Internet Engineering Task Force meeting (IETF 128)](../03-march/ietf-ietf-125.md), to be held in Shenzhen (China) from 6th to 12th March 2027.
+The IO Foundation, is seeking passionate and dedicated individuals to join our cohort of Fellows for the upcoming [Internet Engineering Task Force meeting (IETF 128)](../../season-2026/03-march/ietf-ietf-125.md), to be held in Shenzhen (China) from 6th to 12th March 2027.
 
 {% hint style="warning" %}
 ## NOTICE
@@ -53,7 +53,7 @@ IETF meetings are a major, week-long gathering of Internet experts that happens 
 The Fellowship will include:
 
 * **Four preparation sessions (see** [#timeline](tiof-tu-fellowship-ietf-128.md#timeline "mention")**)**
-* **A Training Bytes session:** [**\[#TIOF\] Training Bytes 2026-03-13 SHENZHEN**](../03-march/tiof-training-bytes-2026-03-13-shenzhen-1.md)
+* **A Training Bytes session:** [**\[#TIOF\] Training Bytes 2026-03-13 SHENZHEN**](../../season-2026/03-march/tiof-training-bytes-2026-03-13-shenzhen-1.md)
 * **Attendance at the IETF 128 Hackathon and Meeting, which will be conducted from Saturday 6th to Friday 12th March 2026.**
 
 ### Why join this Fellowship?
@@ -88,7 +88,7 @@ As a Fellow, you'll be a member of a growing network of technologists working to
 
 **SATURDAY, 8TH FEBRUARY 2026**
 
-<a href="../02-february/tiof-tu-fellowship-ietf-125.md#cohort" class="button primary" data-icon="people-pants">Meet the Fellows</a>
+<a href="../../season-2026/02-february/tiof-tu-fellowship-ietf-125.md#cohort" class="button primary" data-icon="people-pants">Meet the Fellows</a>
 {% endhint %}
 
 {% hint style="success" %}
@@ -102,7 +102,7 @@ Open to _full-time Bachelor's and Post-Grad students_ as well as _Lecturers_ and
 {% hint style="info" %}
 ## RELATED EVENT
 
-[**\[#IETF\] IETF 125**](../03-march/ietf-ietf-125.md)
+[**\[#IETF\] IETF 125**](../../season-2026/03-march/ietf-ietf-125.md)
 {% endhint %}
 {% endcolumn %}
 {% endcolumns %}
@@ -191,8 +191,8 @@ By becoming a Fellow you commit to the following responsibilities:
 * [x] Actively participate in the following events and activities related to this Fellowship:
 
 - Preparation Sessions (see [Timeline](tiof-tu-fellowship-ietf-128.md#timeline))
-- [\[#TIOF\] Training Bytes 2026-03-13 SHENZHEN](../03-march/tiof-training-bytes-2026-03-13-shenzhen.md)
-- [\[IETF\] IETF 125](../03-march/ietf-ietf-125.md)
+- [\[#TIOF\] Training Bytes 2026-03-13 SHENZHEN](../../season-2026/03-march/tiof-training-bytes-2026-03-13-shenzhen.md)
+- [\[IETF\] IETF 125](../../season-2026/03-march/ietf-ietf-125.md)
 - Daily check-ins with the cohort
 
 * [x] Submit your Fellowship Report before the deadline (see [Timeline](tiof-tu-fellowship-ietf-128.md#timeline)).
@@ -220,12 +220,12 @@ By participating in this Fellowship, you will enjoy the following benefits:
 * [x] Fellowship Workshops and onsite mentoring, including Preparation Sessions and Training Bytes (see [Timeline](tiof-tu-fellowship-ietf-128.md#timeline))\
   **Price:** USD  2000 **`Ticket waived`**
 * [x] Free access to the event:\
-  [\[IETF\] IETF 125](../03-march/ietf-ietf-125.md)\
+  [\[IETF\] IETF 125](../../season-2026/03-march/ietf-ietf-125.md)\
   **Price:** USD 160 **`Ticket waived for students`**
 * [x] Networking:
-  * [x] Meet and greet with all the speakers and VIPs attending [#TIOF\] Training Bytes 2026-03-13 SHENZHEN](../03-march/tiof-training-bytes-2026-03-13-shenzhen.md)\
+  * [x] Meet and greet with all the speakers and VIPs attending [#TIOF\] Training Bytes 2026-03-13 SHENZHEN](../../season-2026/03-march/tiof-training-bytes-2026-03-13-shenzhen.md)\
     **Price:** USD 200 **`Ticket waived`**
-  * [x] Attend socials & networking sessions during [\[IETF\] IETF 125](../03-march/ietf-ietf-125.md)\
+  * [x] Attend socials & networking sessions during [\[IETF\] IETF 125](../../season-2026/03-march/ietf-ietf-125.md)\
     **Price:** USD 30 **`Ticket waived`**
 {% endcolumn %}
 
