@@ -30,7 +30,7 @@ layout:
     visible: true
 ---
 
-# \[#TIOF] Open Day 2027
+# \[#TIOF] Open Day 2027-01-13
 
 
 
@@ -45,14 +45,14 @@ The IO Foundation, is seeking passionate and dedicated individuals to join our c
 
 Please note that the **\[#TIOF] TU Fellowship IETF 2027** will run on slightly different dates than IETF 128.
 
-Check the [Timeline](tiof-tu-fellowship-ietf-128-1.md#timeline) below for more details.
+Check the [Timeline](tiof-open-day-2027-01-13.md#timeline) below for more details.
 {% endhint %}
 
 IETF meetings are a major, week-long gathering of Internet experts that happens three times a year, where volunteers from around the world collaborate in technical working groups to develop and advance open internet standards ([RFCs](https://www.ietf.org/process/rfcs/)) that keep the Internet running and improving. These meetings include intense technical sessions, a hackathon, training for new participants and opportunities for new members to learn, with a focus on `rough consensus and running code` to build the Internet's technical foundation.
 
 The Fellowship will include:
 
-* **Four preparation sessions (see** [#timeline](tiof-tu-fellowship-ietf-128-1.md#timeline "mention")**)**
+* **Four preparation sessions (see** [#timeline](tiof-open-day-2027-01-13.md#timeline "mention")**)**
 * **A Training Bytes session:** [**\[#TIOF\] Training Bytes 2026-03-05 KUALA LUMPUR**](../03-march/tiof-training-bytes-2027-03-05-kuala-lumpur.md)
 * **Attendance at the IETF 128 Hackathon and Meeting, which will be conducted from Saturday 6th to Friday 12th March 2026.**
 
@@ -159,7 +159,7 @@ Applicants must understand and abide by the following:
 
 You _**do not**_ need to live in Kuala Lumpur or be a resident of Malaysia, you need to be in Malaysia during:
 
-* Training Bytes: Friday 5th March 2026 (and all the Preparation Sessions, see [#timeline](tiof-tu-fellowship-ietf-128-1.md#timeline "mention"))
+* Training Bytes: Friday 5th March 2026 (and all the Preparation Sessions, see [#timeline](tiof-open-day-2027-01-13.md#timeline "mention"))
 * IETF Hackathon: Saturday 6th + Sunday 7th March 2027
 * IETF Meeting: Monday 8th to Friday 12th March 2027
 {% endhint %}
@@ -192,12 +192,12 @@ By becoming a Fellow you commit to the following responsibilities:
 
 * [x] Actively participate in the following events and activities related to this Fellowship:
 
-- Preparation Sessions (see [Timeline](tiof-tu-fellowship-ietf-128-1.md#timeline))
+- Preparation Sessions (see [Timeline](tiof-open-day-2027-01-13.md#timeline))
 - [\[#TIOF\] Training Bytes 2026-03-13 SHENZHEN](../../season-2026/03-march/tiof-training-bytes-2026-03-13-shenzhen.md)
 - [\[IETF\] IETF 125](../../season-2026/03-march/ietf-ietf-125.md)
 - Daily check-ins with the cohort
 
-* [x] Submit your Fellowship Report before the deadline (see [Timeline](tiof-tu-fellowship-ietf-128-1.md#timeline)).
+* [x] Submit your Fellowship Report before the deadline (see [Timeline](tiof-open-day-2027-01-13.md#timeline)).
 {% endcolumn %}
 
 {% column %}
@@ -219,7 +219,7 @@ By participating in this Fellowship, you will enjoy the following benefits:
 * [x] Learn about how the Internet works at a practical, professional level directly from the global community that makes the Internet.
 * [x] Expand your career options.
 * [x] Transport to and from Shenzhen and accommodation
-* [x] Fellowship Workshops and onsite mentoring, including Preparation Sessions and Training Bytes (see [Timeline](tiof-tu-fellowship-ietf-128-1.md#timeline))\
+* [x] Fellowship Workshops and onsite mentoring, including Preparation Sessions and Training Bytes (see [Timeline](tiof-open-day-2027-01-13.md#timeline))\
   **Price:** USD  2000 **`Ticket waived`**
 * [x] Free access to the event:\
   [\[IETF\] IETF 125](../../season-2026/03-march/ietf-ietf-125.md)\
@@ -262,7 +262,7 @@ The above list of items will be explained in full during the Launching Session.
 {% step %}
 **07/12/2027:  Launching session & opening of applications**
 
-Submit your interest! Make sure to read the [Requirements](tiof-tu-fellowship-ietf-128-1.md#requirements) and understand the [Responsibilities](tiof-tu-fellowship-ietf-128-1.md#responsibilities).\
+Submit your interest! Make sure to read the [Requirements](tiof-open-day-2027-01-13.md#requirements) and understand the [Responsibilities](tiof-open-day-2027-01-13.md#responsibilities).\
 <a href="https://short.theiofoundation.org/tiof-tu-fellowship-ietf-125-registrationhrpage" class="button primary" data-icon="tickets">APPLY NOW</a>
 {% endstep %}
 
@@ -329,7 +329,7 @@ The cohort will meet for an online session where we will discuss feedback and ex
 {% step %}
 **10/04/2026: Issuing of digital certificates**
 
-Fellows who have successfully completed the [Fellowship Requirements](tiof-tu-fellowship-ietf-128-1.md#requirements) will receive a digital certificate as a proof of completion.
+Fellows who have successfully completed the [Fellowship Requirements](tiof-open-day-2027-01-13.md#requirements) will receive a digital certificate as a proof of completion.
 {% endstep %}
 {% endstepper %}
 
