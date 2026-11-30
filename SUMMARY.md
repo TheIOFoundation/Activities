@@ -122,6 +122,7 @@
       * [\[#TIOF\] TU Fellowship IETF 127](calendar/all-seasons/season-2026/11-november/tiof-tu-fellowship-ietf-127.md)
     * [12 - December](calendar/all-seasons/season-2026/12-december/README.md)
       * [\[#TIOF\] TechUpCast 12-2026](calendar/all-seasons/season-2026/12-december/tiof-techupcast-12-2026.md)
+      * [\[#TIOF\] TU Fellowship IETF 128](calendar/all-seasons/season-2026/12-december/tiof-tu-fellowship-ietf-128.md)
   * [Season 2025](calendar/all-seasons/season-2025/README.md)
     * [01 - January](calendar/all-seasons/season-2025/01-january/README.md)
       * [\[#DNA\] Digerati50 Networking Event 2025](calendar/all-seasons/season-2025/01-january/dna-digerati50-networking-event-2025.md)
