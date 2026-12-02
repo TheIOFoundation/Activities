@@ -141,7 +141,7 @@ Registered candidates will also be updated via email.
 {% hint style="warning" %}
 ## LIMITED SPOTS
 
-**APPLY BY: MONDAY, 25TH JANUARY 2026 23:59 (UTC+00)**   <a href="https://short.theiofoundation.org/tiof-tu-fellowship-ietf-125-registrationhrpage" class="button primary" data-icon="tickets">APPLY NOW</a>
+**APPLY BY: WEDNESDAY, 6TH JANUARY 2027 23:59 (UTC+00)**   <a href="https://short.theiofoundation.org/TIOF-TU-Fellowship-IETF-128-registration" class="button primary" data-icon="tickets">APPLY NOW</a>
 {% endhint %}
 
 ## **Terms of Reference**
@@ -152,7 +152,7 @@ Applicants must understand and abide by the following:
 {% column %}
 ### **Requirements**
 
-* [x] Located in Shenzhen for the duration of the Fellowship, and follow the IETF in-time for those joining remotely
+* [x] Located in Kuala Lumpur for the duration of the Fellowship, and follow the IETF in-time for those joining remotely
 
 {% hint style="success" %}
 ## CLARIFICATION
@@ -193,8 +193,8 @@ By becoming a Fellow you commit to the following responsibilities:
 * [x] Actively participate in the following events and activities related to this Fellowship:
 
 - Preparation Sessions (see [Timeline](tiof-tu-fellowship-ietf-128.md#timeline))
-- [\[#TIOF\] Training Bytes 2026-03-13 SHENZHEN](../../season-2026/03-march/tiof-training-bytes-2026-03-13-shenzhen.md)
-- [\[IETF\] IETF 125](../../season-2026/03-march/ietf-ietf-125.md)
+- [\[#TIOF\] Training Bytes 2027-03-05 KUALA LUMPUR](../../season-2026/03-march/tiof-training-bytes-2026-03-13-shenzhen.md)
+- [\[IETF\] IETF 128](../../season-2026/03-march/ietf-ietf-125.md)
 - Daily check-ins with the cohort
 
 * [x] Submit your Fellowship Report before the deadline (see [Timeline](tiof-tu-fellowship-ietf-128.md#timeline)).
@@ -222,12 +222,12 @@ By participating in this Fellowship, you will enjoy the following benefits:
 * [x] Fellowship Workshops and onsite mentoring, including Preparation Sessions and Training Bytes (see [Timeline](tiof-tu-fellowship-ietf-128.md#timeline))\
   **Price:** USD  2000 **`Ticket waived`**
 * [x] Free access to the event:\
-  [\[IETF\] IETF 125](../../season-2026/03-march/ietf-ietf-125.md)\
+  [\[IETF\] IETF 128](../../season-2026/03-march/ietf-ietf-125.md)\
   **Price:** USD 160 **`Ticket waived for students`**
 * [x] Networking:
-  * [x] Meet and greet with all the speakers and VIPs attending [#TIOF\] Training Bytes 2026-03-13 SHENZHEN](../../season-2026/03-march/tiof-training-bytes-2026-03-13-shenzhen.md)\
+  * [x] Meet and greet with all the speakers and VIPs attending [#TIOF\] Training Bytes 2027-03-05 KUALA LUMPUR](../../season-2026/03-march/tiof-training-bytes-2026-03-13-shenzhen.md)\
     **Price:** USD 200 **`Ticket waived`**
-  * [x] Attend socials & networking sessions during [\[IETF\] IETF 125](../../season-2026/03-march/ietf-ietf-125.md)\
+  * [x] Attend socials & networking sessions during [\[IETF\] IETF 1](../../season-2026/03-march/ietf-ietf-125.md)\
     **Price:** USD 30 **`Ticket waived`**
 {% endcolumn %}
 
@@ -248,7 +248,7 @@ By participating in this Fellowship, you will enjoy the following benefits:
 
 The following items are covered in this Fellowship:
 
-<table><thead><tr><th width="181" valign="top">ITEM</th><th width="121">COVERED<select><option value="hE9nSvbws5DY" label="Yes" color="blue"></option><option value="YdnQRDyLePqW" label="No" color="blue"></option><option value="dIrPcDKdU7qO" label="Partially" color="blue"></option><option value="ETybMsBQmBur" label="Not Applicable" color="blue"></option><option value="92I4vhzEL4b9" label="As applicable" color="blue"></option><option value="JuARprnN38Mt" label="See Notes" color="blue"></option></select></th><th>NOTES</th></tr></thead><tbody><tr><td valign="top">Fellowship costs</td><td><span data-option="hE9nSvbws5DY">Yes</span></td><td>TIOF will cover this cost in full.</td></tr><tr><td valign="top">Training Bytes ticket</td><td><span data-option="hE9nSvbws5DY">Yes</span></td><td>TIOF will cover this cost in full.</td></tr><tr><td valign="top">Event ticket</td><td><span data-option="hE9nSvbws5DY">Yes</span></td><td>TIOF will cover this cost in full <strong>for students</strong>.<br><strong>NOTE: TIOF will cover this cost for non-students subject to securing funding.</strong></td></tr><tr><td valign="top">Transportation</td><td><span data-option="92I4vhzEL4b9">As applicable</span></td><td><strong>NOTE: For fully sponsored, Fellows TIOF will facilitate a package through an agent.</strong></td></tr><tr><td valign="top">Accommodation</td><td><span data-option="92I4vhzEL4b9">As applicable</span></td><td><strong>NOTE: For fully sponsored, Fellows TIOF will facilitate a package through an agent.</strong></td></tr><tr><td valign="top">F&#x26;B</td><td><span data-option="92I4vhzEL4b9">As applicable</span></td><td>Fellows will benefit of F&#x26;B as provided by the event and complemented with a stipend.</td></tr><tr><td valign="top">Per diem</td><td><span data-option="YdnQRDyLePqW">No</span></td><td>This Fellowship does not include per diem.</td></tr><tr><td valign="top">Visa</td><td><span data-option="92I4vhzEL4b9">As applicable</span></td><td>This Fellowship <strong>may</strong> involve visas depending on your passport.<br><strong>NOTE: TIOF will facilitate a package through an agent.</strong></td></tr><tr><td valign="top">Others</td><td><span data-option="JuARprnN38Mt">See Notes</span></td><td>This list may be updated as necessary.</td></tr></tbody></table>
+<table><thead><tr><th width="181" valign="top">ITEM</th><th width="121">COVERED<select><option value="hE9nSvbws5DY" label="Yes" color="blue"></option><option value="YdnQRDyLePqW" label="No" color="blue"></option><option value="dIrPcDKdU7qO" label="Partially" color="blue"></option><option value="ETybMsBQmBur" label="Not Applicable" color="blue"></option><option value="92I4vhzEL4b9" label="As applicable" color="blue"></option><option value="JuARprnN38Mt" label="See Notes" color="blue"></option></select></th><th>NOTES</th></tr></thead><tbody><tr><td valign="top">Fellowship costs</td><td><span data-option="hE9nSvbws5DY">Yes</span></td><td>TIOF will cover this cost in full.</td></tr><tr><td valign="top">Training Bytes ticket</td><td><span data-option="hE9nSvbws5DY">Yes</span></td><td>TIOF will cover this cost in full.</td></tr><tr><td valign="top">Event ticket</td><td><span data-option="hE9nSvbws5DY">Yes</span></td><td>TIOF will cover this cost in full <strong>for students</strong>.<br><strong>NOTE: TIOF will cover this cost for non-students subject to securing funding.</strong></td></tr><tr><td valign="top">Transportation</td><td><span data-option="92I4vhzEL4b9">As applicable</span></td><td><strong>NOTE: For fully sponsored, Fellows TIOF will facilitate a package through an agent.</strong></td></tr><tr><td valign="top">Accommodation</td><td><span data-option="92I4vhzEL4b9">As applicable</span></td><td><strong>NOTE: For fully sponsored, Fellows TIOF will facilitate a package through an agent.</strong></td></tr><tr><td valign="top">F&#x26;B</td><td><span data-option="92I4vhzEL4b9">As applicable</span></td><td>Fellows will benefit of F&#x26;B as provided by the event, Fellow should arrange for themselves outside of those</td></tr><tr><td valign="top">Per diem</td><td><span data-option="YdnQRDyLePqW">No</span></td><td>This Fellowship does not include per diem.</td></tr><tr><td valign="top">Visa</td><td><span data-option="92I4vhzEL4b9">As applicable</span></td><td>This Fellowship <strong>may</strong> involve visas depending on your passport.<br><strong>NOTE: TIOF will facilitate a package through an agent.</strong></td></tr><tr><td valign="top">Others</td><td><span data-option="JuARprnN38Mt">See Notes</span></td><td>This list may be updated as necessary.</td></tr></tbody></table>
 
 {% hint style="warning" %}
 ## NOTICE
@@ -263,7 +263,7 @@ The above list of items will be explained in full during the Launching Session.
 **07/12/2027:  Launching session & opening of applications**
 
 Submit your interest! Make sure to read the [Requirements](tiof-tu-fellowship-ietf-128.md#requirements) and understand the [Responsibilities](tiof-tu-fellowship-ietf-128.md#responsibilities).\
-<a href="https://short.theiofoundation.org/tiof-tu-fellowship-ietf-125-registrationhrpage" class="button primary" data-icon="tickets">APPLY NOW</a>
+<a href="https://short.theiofoundation.org/TIOF-TU-Fellowship-IETF-128-registration" class="button primary" data-icon="tickets">APPLY NOW</a>
 {% endstep %}
 
 {% step %}
@@ -305,7 +305,7 @@ The cohort will gather online to prepare for the IETF 128 (2h).
 {% step %}
 **5/03/27: Training Bytes**
 
-The cohort will gather for a Training Bytes session at Shenzhen (exact location TBA).
+The cohort will gather for a Training Bytes session at Kuala Lumpur (exact location TBA).
 {% endstep %}
 
 {% step %}
@@ -336,7 +336,7 @@ Fellows who have successfully completed the [Fellowship Requirements](tiof-tu-fe
 {% hint style="warning" %}
 ## LIMITED SPOTS
 
-**APPLY BY: WEDNESDAY, 6TH JANUARY 2027 23:59 (UTC+00)**   <a href="https://short.theiofoundation.org/tiof-tu-fellowship-ietf-125-registrationhrpage" class="button primary" data-icon="tickets">APPLY  NOW</a>
+**APPLY BY: WEDNESDAY, 6TH JANUARY 2027 23:59 (UTC+00)**   <a href="https://short.theiofoundation.org/TIOF-TU-Fellowship-IETF-128-registration" class="button primary" data-icon="tickets">APPLY  NOW</a>
 {% endhint %}
 
 ## Cohort
@@ -375,14 +375,14 @@ Here's a suggested text:
 
 {% code overflow="wrap" %}
 ```
-⚡ Check out this @TUFellowship opportunity from @TheIOFoundation to attend #IETF125!
+⚡ Check out this @TUFellowship opportunity from @TheIOFoundation to attend #IETF128!
 
-🎫 Register now at https://short.theiofoundation.org/tiof-tu-fellowship-ietf-125-registrationhrpage
+🎫 Register now at https://Short.TheIOFoundation.org/TIOF-TU-Fellowship-IETF-128-registration
 
-📅 Deadline: 25TH JANUARY 2026
+📅 Deadline: 6TH JANUARY 2027
 
 More information:
-https://Short.TheIOFoundation.org/tiof-tu-fellowship-ietf-125-InfoPage
+https://Short.TheIOFoundation.org/TIOF-TU-Fellowship-IETF-128-InfoPage
 ```
 {% endcode %}
 
