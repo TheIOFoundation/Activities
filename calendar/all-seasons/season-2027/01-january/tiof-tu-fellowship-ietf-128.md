@@ -38,7 +38,7 @@ layout:
 {% column width="58.333333333333336%" %}
 ## About
 
-The IO Foundation, is seeking passionate and dedicated individuals to join our cohort of Fellows for the upcoming [Internet Engineering Task Force meeting (IETF 128)](../03-march/ietf-ietf-128.md), to be held in Shenzhen (China) from 6th to 12th March 2027.
+The IO Foundation, is seeking passionate and dedicated individuals to join our cohort of Fellows for the upcoming [Internet Engineering Task Force meeting (IETF 128)](../03-march/ietf-ietf-128.md), to be held in Kuala Lumpur (Malaysia) from 6th to 12th March 2027.
 
 {% hint style="warning" %}
 ## NOTICE
