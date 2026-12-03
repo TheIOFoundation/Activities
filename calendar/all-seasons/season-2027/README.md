@@ -1,5 +1,4 @@
 ---
-hidden: true
 noIndex: true
 icon: leaf
 cover: ../../../.gitbook/assets/TEMPLATE.png
