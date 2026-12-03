@@ -2,9 +2,7 @@
 hidden: true
 noIndex: true
 icon: calendar-circle-user
-cover: >-
-  ../../../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF - Page Header
-  Template Event XXX v1.0.png
+cover: ../../../../.gitbook/assets/TIOF 2026 IETF 128 (KL, Malaysia)-LinkedIn.png
 coverY: 0
 layout:
   width: default
@@ -36,25 +34,27 @@ layout:
 
 ## About
 
-The Internet Engineering Task Force ([IETF](https://www.ietf.org/)) will have their second meeting for Season 2026 in Vienna, Austria.
+##### About
 
-The IO Foundation will be there to support the advancement of Request For Comments (RFCs) that protect digital citizens by design.
+The Internet Engineering Task Force (IETF) holds week-long meetings three times a year where engineers, researchers, network operators, and policy/standards contributors from around the world collaborate in working groups to develop and advance open internet standards (RFCs).
 
-{% hint style="info" %}
-Fellowship opportunity:
+IETF 128 takes place from Saturday, 6th March to Friday, 12th March 2027 at the Kuala Lumpur Convention Centre in Kuala Lumpur, Malaysia, including the weekend Hackathon and Code Sprint followed by working group and technical sessions throughout the week.
 
-If you:
+The IO Foundation (TIOF) participates in IETF 128 to support the advancement of Data-Centric Digital Rights (DCDR) and open standards by design, bringing students, academic partners, and professionals (including HRD Corp participants) into global standards work.
 
-* Are a full-time student (Bachelor, Master, Doctorate)
+##### TIOF as Local Partner for IETF 128
 
-you should consider submitting to our [\[#TIOF\] Fellowship - IETF 126](../../season-2026/07-july/tiof-tu-fellowship-ietf-126.md) opportunity!
-{% endhint %}
+For IETF 128 in Kuala Lumpur, The IO Foundation serves as a local partner, helping connect regional and international participants with local academic institutions, student clubs (such as Argos Clubs), and community networks across Malaysia and Southeast Asia.
 
-## Activity Details
+As a local partner for IETF 128, TIOF supports:
 
-<table><thead><tr><th width="210"></th><th></th></tr></thead><tbody><tr><td>? <strong>Title</strong></td><td><a href="../../season-2026/07-july/ietf-ietf-126.md">IETF 126</a></td></tr><tr><td>? <strong>Activity Type</strong></td><td>Meeting</td></tr><tr><td><strong>? Date Start</strong></td><td>Saturday 18th July 2026</td></tr><tr><td>? <strong>Date End</strong></td><td>Friday 24th July 2026</td></tr><tr><td><a href="https://maps.app.goo.gl/rJy6LXpuWgWwKtFn8"><strong>?</strong></a> <strong>Location</strong></td><td>Hilton Vienna Park</td></tr><tr><td>? <strong>RSVP</strong></td><td><a href="https://registration.ietf.org/126/">IETF's Registration Platform</a></td></tr></tbody></table>
+* Local coordination and onboarding for participating students, universities, and cohorts in Kuala Lumpur
+* Pre-meeting preparation and training activities ahead of the meeting week
+* Bridging local university and industry communities with the broader IETF standards ecosystem
 
-### Agenda
+##### Regular Reporting at EODIR
+
+The IO Foundation regularly reports on its fellowship cohorts and capacity-building activities at the IETF's Education and Outreach Directorate (EODIR). Through EODIR sessions, TIOF shares outcomes, insights, and lessons learned from its fellowships and training initiatives to help strengthen newcomer onboarding, mentoring, and outreach across the IETF community.
 
 {% hint style="info" %}
 The Agenda is yet to be published by the IETF.

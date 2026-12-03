@@ -1,4 +1,5 @@
 ---
+description: 'Open Day: From IETF Habitat Training to the IETF 128 Fellowship'
 icon: calendar-circle-user
 cover: >-
   ../../../../.gitbook/assets/[#TIOF] Comms [P] XXXX-XX-XX [#TIOF] TU Fellowship
@@ -38,29 +39,27 @@ layout:
 {% column width="58.333333333333336%" %}
 ## About
 
-The IO Foundation, is seeking passionate and dedicated individuals to join our cohort of Fellows for the upcoming [Internet Engineering Task Force meeting (IETF 128)](../03-march/ietf-ietf-128.md), to be held in Shenzhen (China) from 6th to 12th March 2027.
+The IO Foundation (TIOF) invites companies, HRD Corp members, university faculty, researchers, and students to our TIOF Open Day on Wednesday, 13th January 2027, organized ahead of IETF 128 in Kuala Lumpur, Malaysia (6–12 March 2027).
 
-{% hint style="warning" %}
-## NOTICE
+This Open Day presents the TIOF Academy Standardization Series: IETF Habitat Course Pathway, our structured training pathway for corporates and universities and features the Official Launch of the TechUp Fellowship for IETF 128 starting at 13:00 (UTC+08).
 
-Please note that the **\[#TIOF] TU Fellowship IETF 2027** will run on slightly different dates than IETF 128.
+### How the Pathway Connects Training to the Fellowship
 
-Check the [Timeline](tiof-open-day-2027-01-13-kuala-lumpur.md#timeline) below for more details.
-{% endhint %}
+Participating effectively in global internet standards (RFCs) requires more than just showing up to a meeting—it requires structured preparation. At this Open Day, we will walk you through the complete progression from foundational training to real-world standards engagement:
 
-IETF meetings are a major, week-long gathering of Internet experts that happens three times a year, where volunteers from around the world collaborate in technical working groups to develop and advance open internet standards ([RFCs](https://www.ietf.org/process/rfcs/)) that keep the Internet running and improving. These meetings include intense technical sessions, a hackathon, training for new participants and opportunities for new members to learn, with a focus on `rough consensus and running code` to build the Internet's technical foundation.
+1.  The TIOF Academy: IETF Habitat Pathway (For Companies & Universities):
 
-The Fellowship will include:
+    A structured, three-stage curriculum (Tracker, Practitioner, and Leader) comprising 15 specialized courses and 3 recurring meeting-cycle formats. Designed for corporate engineering teams (HRD Corp claimable) and academic institutions, these courses build the practical skills needed to read RFCs, navigate the IETF Datatracker, draft technical proposals, and engage in Working Groups.
+2.  The Pathway to the IETF 128 Fellowship (Launching at 13:00):
 
-* **Four preparation sessions (see** [#timeline](tiof-open-day-2027-01-13-kuala-lumpur.md#timeline "mention")**)**
-* **A Training Bytes session:** [**\[#TIOF\] Training Bytes 2026-03-05 KUALA LUMPUR**](../03-march/tiof-training-bytes-2027-03-05-kuala-lumpur.md)
-* **Attendance at the IETF 128 Hackathon and Meeting, which will be conducted from Saturday 6th to Friday 12th March 2026.**
+    Training is the springboard into live global participation. During the 13:00 launch session, we will officially unveil the TechUp Fellowship for IETF 128 (Contributor & NOC Tracks), explaining how trained candidates, students, and sponsored corporate/HRD Corp participants can apply what they learn on the international stage in Kuala Lumpur.
 
-### Why join this Fellowship?
+### Why Attend?&#x20;
 
-TIOF Fellows represent The IO Foundation on an international stage while contributing to advancing the Data-Centric Digital Rights (DCDR) advocacy by actively engaging in Standards Developing Organizations (SDOs) with their communities and the technical standards they produce.
-
-As a Fellow, you'll be a member of a growing network of technologists working towards ensuring that technology protects citizens by design.
+* Structured Workforce Upskilling: Train engineering, cybersecurity, and policy teams through HRD Corp claimable courses (Tracker, Practitioner, and Leader stages).
+* Organizational Readiness & Sponsorship: Learn how your company can sponsor staff or entire cohorts to progress from foundational courses directly into IETF 128 participation.
+* From Campus to Global Standards: Discover how students and researchers can build technical standards literacy through the IETF Habitat courses and apply for the IETF 128 Fellowship.
+* The TIOF Trainer Pathway: Learn how universities can partner with TIOF to certify top final-year students and graduates as official IETF Academy Trainers.
 {% endcolumn %}
 
 {% column width="41.666666666666664%" %}

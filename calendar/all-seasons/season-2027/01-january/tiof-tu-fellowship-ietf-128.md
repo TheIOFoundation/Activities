@@ -1,9 +1,7 @@
 ---
 icon: calendar-circle-user
-cover: >-
-  ../../../../.gitbook/assets/[#TIOF] Comms [P] XXXX-XX-XX [#TIOF] TU Fellowship
-  APRICOT 2026 - Gitbook Hero XXX v1.0.png
-coverY: 0
+cover: ../../../../.gitbook/assets/TIOF 2026 IETF 128 (KL, Malaysia)-LinkedIn.png
+coverY: 150
 layout:
   width: default
   cover:
