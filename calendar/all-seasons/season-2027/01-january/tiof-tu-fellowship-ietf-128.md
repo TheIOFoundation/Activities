@@ -258,44 +258,45 @@ The above list of items will be explained in full during the Launching Session.
 
 {% stepper %}
 {% step %}
-**07/12/2027:  Launching session & opening of applications**
+**07/12/2027:  Opening of applications for Argos Clubs Members (ACMs)**\
+**WHAT IS AN ARGOS CLUB?**
 
 Submit your interest! Make sure to read the [Requirements](tiof-tu-fellowship-ietf-128.md#requirements) and understand the [Responsibilities](tiof-tu-fellowship-ietf-128.md#responsibilities).\
 <a href="https://short.theiofoundation.org/TIOF-TU-Fellowship-IETF-128-registration" class="button primary" data-icon="tickets">APPLY NOW</a>
 {% endstep %}
 
 {% step %}
-**06/01/26: Closing of applications**&#x20;
+13/01/2027: Open Day & Opening of international applications
+
+
+{% endstep %}
+
+{% step %}
+**24/01/27: Closing of applications**&#x20;
 
 Applications will not be accepted beyond this date (UTC + 00).
 {% endstep %}
 
 {% step %}
-**08/01/27: Announcement of the cohort**
+**27/01/27: Announcement of the cohort**
 
 TIOF will announce the final list of the cohort.
 {% endstep %}
 
 {% step %}
-**6/02/27: Preparation session #**&#x31;
+**13/02/27: Preparation session #1**
 
 This first session will serve as a general orientation to the Fellowship (2h)
 {% endstep %}
 
 {% step %}
-**13/02/27: Preparation session #2**
+**20/02/27: Preparation session #2**
 
 The cohort will gather online to prepare for the IETF 128 (2h).
 {% endstep %}
 
 {% step %}
-**20/02/27: Preparation session #3**
-
-The cohort will gather online to prepare for the IETF 128 (2h).
-{% endstep %}
-
-{% step %}
-**27/02/27: Preparation session #4**
+**27/02/27: Preparation session #3**
 
 The cohort will gather online to prepare for the IETF 128 (2h).
 {% endstep %}
@@ -319,13 +320,13 @@ Submit your Fellowship Report for evaluation.
 {% endstep %}
 
 {% step %}
-**03/04/26: Review call**
+**27/03/27: Review call**
 
 The cohort will meet for an online session where we will discuss feedback and explore next steps and opportunities.
 {% endstep %}
 
 {% step %}
-**10/04/2026: Issuing of digital certificates**
+**10/04/2027: Issuing of digital certificates**
 
 Fellows who have successfully completed the [Fellowship Requirements](tiof-tu-fellowship-ietf-128.md#requirements) will receive a digital certificate as a proof of completion.
 {% endstep %}
