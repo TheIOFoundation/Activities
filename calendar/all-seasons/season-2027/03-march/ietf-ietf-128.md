@@ -57,14 +57,23 @@ As a local partner for IETF 128, TIOF supports:
 The IO Foundation regularly reports on its fellowship cohorts and capacity-building activities at the IETF's Education and Outreach Directorate (EODIR). Through EODIR sessions, TIOF shares outcomes, insights, and lessons learned from its fellowships and training initiatives to help strengthen newcomer onboarding, mentoring, and outreach across the IETF community.
 
 {% hint style="info" %}
-The Agenda is yet to be published by the IETF.
+TIOF at IETF 127 EODIR: [https://youtu.be/9wv05hPKwCk](https://youtu.be/9wv05hPKwCk)
 {% endhint %}
 
-## ProtocolWatch
+### TIOF Fellowship at IETF 128
 
-```
-// COMING SOON!
-```
+{% hint style="warning" %}
+**Fellowshop SUBMISSION DEADLINE WEDNESDAY, 06TH JANUARY**\
+**2027 - 23:59 (UTC+00)**
+-------------------------
+
+## &#x20;<a href="https://discover.theiofoundation.org/activities/calendar/all-seasons/season-2027/01-january/tiof-tu-fellowship-ietf-128" class="button primary" data-icon="tickets">Find OUT in OUR INFO PAGE</a>
+
+
+
+{% endhint %}
+
+<div align="center"><figure><img src="../../../../.gitbook/assets/qr-code-192452_1024px.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## TIOF @ IETF 126
 
