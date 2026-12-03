@@ -49,7 +49,7 @@
     * [12 - December](calendar/all-seasons/season-2028/12-december.md)
   * [Season 2027](calendar/all-seasons/season-2027/README.md)
     * [01 - January](calendar/all-seasons/season-2027/01-january/README.md)
-      * [\[#TIOF\] TU Fellowship IETF 128](calendar/all-seasons/season-2027/01-january/tiof-tu-fellowship-ietf-128.md)
+      * [\[#TIOF\] TU Fellowship IETF 128 - Contributor Track](calendar/all-seasons/season-2027/01-january/tiof-tu-fellowship-ietf-128-contributor-track.md)
       * [\[#TIOF\] Open Day 2027-01-13 Kuala Lumpur](calendar/all-seasons/season-2027/01-january/tiof-open-day-2027-01-13-kuala-lumpur.md)
     * [02 - February](calendar/all-seasons/season-2027/02-february.md)
     * [03 - March](calendar/all-seasons/season-2027/03-march/README.md)
