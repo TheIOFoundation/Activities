@@ -1,0 +1,299 @@
+---
+description: Bringing academia, industry and talent to the rooms where tech is decided
+icon: calendar-circle-user
+cover: >-
+  ../../../../.gitbook/assets/[#TIOF] Comms [P] XXXX-XX-XX [#TIOF] TU Fellowship
+  APRICOT 2026 - Gitbook Hero XXX v1.0.png
+coverY: 0
+layout:
+  width: default
+  cover:
+    visible: true
+    size: hero
+    mask: none
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
+# \[#TIOF] Standards Day Kuala Lumpur 2027
+
+{% columns %}
+{% column width="58.333333333333336%" %}
+## About
+
+Technical standards decide how the technology we use every day works and who gets a say in it. Standards Day Kuala Lumpur 2027 brings the organizations that write them (IETF, IRTF, ICANN, ITU-T and ISOC) together with Malaysia's MTSFB for one day, two months before [IETF 128](../03-march/ietf-ietf-128.md) comes to Kuala Lumpur. Academia, industry, government and the local tech community will learn how these organizations work and how to take part in them. The day also hosts the launch of the TIOF Fellowships for IETF 128.
+
+## Who should attend
+
+* **Lecturers, researchers and academic decision makers:** bring standards work into teaching and research, and start an Argos Club at their university.
+* **Students of any tech field:** start contributing early through the TIOF Fellowships and Argos Clubs.
+* **Tech companies of any kind and size, with their engineers and managers:** take part in the standards their products depend on. Companies paying the HRDCorp levy can also train their staff at no extra cost.
+* **Public agencies and MTSFB Working Group members:** connect national standardization with the global SDOs.
+* **The local tech community, partners and sponsors:** meet the people behind the standards ahead of IETF 128.
+* **Universities across Southeast Asia:** join online.
+
+No prior experience with standards needed.
+{% endcolumn %}
+
+{% column width="41.666666666666664%" %}
+<p align="center"><a class="button primary" data-icon="tickets">REGISTER</a></p>
+
+{% hint style="info" %}
+## WHEN AND WHERE
+
+**WEDNESDAY, 13TH JANUARY 2027**\
+**09:00 TO 17:00 (UTC+08)**
+
+Co-labs The Starling+, Petaling Jaya and online
+{% endhint %}
+
+{% hint style="warning" %}
+## REGISTRATION CLOSES
+
+**TUESDAY, 12TH JANUARY 2027**
+{% endhint %}
+
+{% hint style="success" %}
+## FREE ENTRY
+
+In person or online, both through Airmeet.
+{% endhint %}
+
+{% hint style="info" %}
+## RELATED EVENT
+
+[**\[#IETF\] IETF 128**](../03-march/ietf-ietf-128.md)
+{% endhint %}
+{% endcolumn %}
+{% endcolumns %}
+
+{% hint style="success" %}
+## Contact Us for more info:
+
+* **Email:** [Contact@TheIOFoundation.org](mailto:Contact@TheIOFoundation.org?subject=Reaching%20out%20from%20the%20website.)
+* **Telegram:** [@TIOFContact](https://t.me/TIOFContact)
+{% endhint %}
+
+## Agenda
+
+All times are UTC+08. Speakers are added as they confirm.
+
+{% stepper %}
+{% step %}
+**09:00 to 10:00: Doors open and breakfast**
+
+Doors open at 09:00, registration from 09:30, light breakfast.
+{% endstep %}
+
+{% step %}
+**10:00 to 10:05: Welcome and housekeeping**
+
+Jean F. Queralt (The IO Foundation, Founder and CEO)
+{% endstep %}
+
+{% step %}
+**10:05 to 10:15: Intro to The IO Foundation**
+
+Jean F. Queralt (The IO Foundation, Founder and CEO)
+{% endstep %}
+
+{% step %}
+**10:15 to 10:45: Intro to technical standards**
+
+What standards are, who writes them (SDOs) and how they connect.
+
+Jean F. Queralt (The IO Foundation, Founder and CEO)
+{% endstep %}
+
+{% step %}
+**10:45 to 11:15: Intro to the IETF and IETF 128**
+
+Speaker to be announced.
+{% endstep %}
+
+{% step %}
+**11:15 to 12:00: Intro to the IRTF and its value for academia**
+
+Speaker to be announced.
+{% endstep %}
+
+{% step %}
+**12:00 to 12:30: Malaysian standardization and MTSFB**
+
+Speaker to be announced.
+{% endstep %}
+
+{% step %}
+**12:30 to 13:20: Lunch**
+{% endstep %}
+
+{% step %}
+**13:20 to 13:50: Intro to ICANN and its importance to industry**
+
+Speaker to be announced.
+{% endstep %}
+
+{% step %}
+**13:50 to 14:35: Intro to ITU-T: Study Group 17 and the Agentic AI group**
+
+Speaker to be announced.
+{% endstep %}
+
+{% step %}
+**14:35 to 15:05: Intro to ISOC**
+
+How ISOC protects the Internet globally and helps these organizations work together.
+
+Speaker to be announced.
+{% endstep %}
+
+{% step %}
+**15:05 to 15:15: TIOF Academy: training at no extra cost through HRDCorp**
+
+With TION-MY as local implementing partner.
+
+Jean F. Queralt (The IO Foundation, Founder and CEO)
+{% endstep %}
+
+{% step %}
+**15:15 to 15:30: Introduction to Argos Clubs**
+
+Argos Club Presidents.
+{% endstep %}
+
+{% step %}
+**15:30 to 15:50: Launch of the TIOF Fellowships for IETF 128**
+
+Timeline, Tracks, structure and how to apply.
+
+Jean F. Queralt (The IO Foundation, Founder and CEO)
+{% endstep %}
+
+{% step %}
+**15:50 to 16:00: What's coming up in 2027**
+
+The 19th APNG Camp, IETF 128 week and the 2027 meetings of the organizations on stage (see [below](tiof-standards-day-kuala-lumpur-2027.md#whats-coming-up-in-2027)).
+{% endstep %}
+
+{% step %}
+**16:00 to 17:00: Networking**
+
+With light F\&B.
+{% endstep %}
+{% endstepper %}
+
+## Speakers
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>Jean F. Queralt</strong></td><td>Founder and CEO</td><td><em>The IO Foundation</em></td></tr><tr><td><strong>MORE TO COME!</strong></td><td>Speakers from IETF, IRTF, ICANN, ITU-T, ISOC and MTSFB will be announced here as they confirm.</td><td></td></tr></tbody></table>
+
+{% hint style="info" %}
+## TIOF FELLOWSHIPS FOR IETF 128
+
+The TIOF Fellowships for IETF 128 (Contributor Track) open on the day. Applications close on **24 January 2027, 23:59 (UTC+00)**.
+
+<a href="tiof-tu-fellowship-ietf-128-contributor-track.md" class="button primary" data-icon="people-pants">CONTRIBUTOR TRACK</a>
+{% endhint %}
+
+{% hint style="success" %}
+## TRAINING AT NO EXTRA COST
+
+Employers paying the HRDCorp levy can train their staff through TIOF Academy courses at no extra cost, with TION-MY as local implementing partner.
+{% endhint %}
+
+## Argos Clubs
+
+Argos Clubs are university-based technology clubs, part of The IO Foundation's TechUp Initiative, where students learn, build and connect around technical standards and infrastructure. Universities that want to start an Argos Club can meet the Argos Club Presidents on the day or reach out to the team.
+
+## What's coming up in 2027
+
+| Dates           | Activity                                                                                                                                         | Place                                            |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------ |
+| 18 to 29 Jan    | [ITU-T Study Group 17 (Security)](https://www.itu.int/en/ITU-T/studygroups/com17/Pages/default.aspx)                                             | Geneva                                           |
+| 24 Feb to 4 Mar | [APRICOT 2027 and APNIC 63](https://2027.apricot.net/)                                                                                           | Hong Kong SAR                                    |
+| 5 to 7 Mar      | 19th APNG Camp                                                                                                                                   | To be confirmed                                  |
+| 5 Mar           | [\[#TIOF\] Training Bytes 2027-03-05 Kuala Lumpur](../03-march/tiof-training-bytes-2027-03-05-kuala-lumpur.md)                                   | Kuala Lumpur                                     |
+| 6 to 12 Mar     | [IETF 128](../03-march/ietf-ietf-128.md) (Hackathon 6 to 7 Mar, meeting 8 to 12 Mar)                                                             | Kuala Lumpur Convention Centre                   |
+| 13 to 18 Mar    | [ICANN88 Community Forum](https://www.icann.org/en/engagement-calendar/details/icann88-lisbon-community-forum-2027-03-13)                        | Lisbon                                           |
+| 14 to 17 Jun    | [ICANN89 Policy Forum](https://www.icann.org/en/engagement-calendar/details/icann89-vancouver-policy-forum-2027-06-14)                           | Vancouver                                        |
+| 23 Jun          | [MYNOG 2027](https://www.mynog.org/)                                                                                                             | CCEC @ The Vertical, Bangsar South, Kuala Lumpur |
+| 17 to 23 Jul    | [IETF 129](https://www.ietf.org/meeting/129/)                                                                                                    | Berlin                                           |
+| 3 to 10 Sep     | [APNIC 64](https://www.apnic.net/events/conferences/)                                                                                            | Ulaanbaatar                                      |
+| 30 Oct to 4 Nov | [ICANN90 Annual General Meeting](https://www.icann.org/en/announcements/details/icann90-annual-general-meeting-location-announced-24-09-2026-en) | Adelaide                                         |
+| 6 to 12 Nov     | [IETF 130](https://www.ietf.org/how/meetings/upcoming/)                                                                                          | Vancouver                                        |
+| To be confirmed | IDNOG 2027                                                                                                                                       | Indonesia                                        |
+
+ICANN meetings are free and open to everyone, in person or remotely. IETF meetings can be joined in person or online.
+
+## How to attend
+
+In person or online, both through Airmeet. Registration closes on **Tuesday 12 January 2027**. Registering also gives access to the TechUp Community online. Argos Club members are invited directly.
+
+<p align="center"><a class="button primary" data-icon="tickets">REGISTER</a></p>
+
+## Venue
+
+**Co-labs The Starling+**\
+Level 4, Uptown 7, 7 Jalan SS 21/39, Damansara Utama, 47400 Petaling Jaya, Selangor
+
+Breakfast, lunch and networking F\&B included.
+
+## Share this opportunity
+
+Help spread the word about Standards Day Kuala Lumpur 2027.
+
+Here's a suggested text:
+
+{% code overflow="wrap" %}
+```
+⚡ Join @TheIOFoundation at Standards Day Kuala Lumpur 2027: academia, industry and talent in the rooms where tech is decided. Meet IETF, IRTF, ICANN, ITU-T, ISOC and MTSFB ahead of #IETF128.
+
+📅 Wednesday 13 January 2027, 09:00 to 17:00 (UTC+08), Petaling Jaya and online
+
+🎫 Free entry. Register by 12 January 2027
+
+More information:
+https://discover.theiofoundation.org/activities/calendar/all-seasons/season-2027/01-january/tiof-standards-day-kuala-lumpur-2027
+```
+{% endcode %}
+
+## Frequently Asked Questions
+
+<details>
+
+<summary>Is it free?</summary>
+
+Yes. Entry is free, in person and online.
+
+</details>
+
+<details>
+
+<summary>Can I join online?</summary>
+
+Yes. Register on Airmeet and follow the day online.
+
+</details>
+
+<details>
+
+<summary>Who can bring a company to the HRDCorp session?</summary>
+
+Any tech company can attend. Companies paying the HRDCorp levy can also train their staff through TIOF Academy at no extra cost.
+
+</details>
