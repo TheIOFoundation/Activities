@@ -62,24 +62,20 @@ As a Fellow, you'll be a member of a growing network of technologists working to
 {% endcolumn %}
 
 {% column width="41.666666666666664%" %}
-{% hint style="info" %}
+{% hint style="info" icon="people-line" %}
 ## TECHUP COMMUNITY
 
 Submit your application through your TechUp Community Account (TCA) Dashboard.<br>
 
 <a href="https://identity.theiofoundation.org/" class="button primary" data-icon="user-lock">Log into your TCA</a><br>
-{% endhint %}
 
-{% hint style="warning" %}
-**TECHUP COMMUNITY**\
-**SUBMISSION DEADLINE**
------------------------
+<mark style="color:$danger;">**DEADLINE**</mark>
 
 **WEDNESDAY, 06TH JANUARY**\
 **2027 - 23:59 (UTC+00)**<br>
 {% endhint %}
 
-{% hint style="danger" icon="file-lines" %}
+{% hint style="danger" icon="universal-access" %}
 ## PUBLIC APPLICATIONS
 
 Public applications will open in January. Join our Launch Session for more information.
