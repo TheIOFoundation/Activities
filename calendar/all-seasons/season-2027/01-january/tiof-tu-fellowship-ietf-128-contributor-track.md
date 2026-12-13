@@ -62,9 +62,13 @@ As a Fellow, you'll be a member of a growing network of technologists working to
 {% endcolumn %}
 
 {% column width="41.666666666666664%" %}
-<p align="center"><a href="https://short.theiofoundation.org/TIOF-TU-Fellowship-IETF-128-registration" class="button primary" data-icon="tickets">APPLY NOW</a></p>
+{% hint style="info" %}
+## TECHUP COMMUNITY
 
-<div align="center"><figure><img src="../../../../.gitbook/assets/qr-code-212802_4096px.png" alt=""><figcaption></figcaption></figure></div>
+Submit your application through your TechUp Community Account (TCA) Dashboard.<br>
+
+<a href="https://identity.theiofoundation.org/" class="button primary" data-icon="user-lock">Log into your TCA</a><br>
+{% endhint %}
 
 {% hint style="warning" %}
 ## **SUBMISSION DEADLINE**
@@ -73,14 +77,20 @@ As a Fellow, you'll be a member of a growing network of technologists working to
 **2027 - 23:59 (UTC+00)**<br>
 {% endhint %}
 
-{% hint style="info" %}
-## LAUNCHING SESSION
+{% hint style="danger" icon="file-lines" %}
+## PUBLIC APPLICATIONS
 
-Join Our Launching Session Hybrid on  Wednesday, 13 January 2027
+Public applications will open in January. Join our Launch Session for more information.
+{% endhint %}
+
+{% hint style="info" %}
+## LAUNCH SESSION
+
+Join Our Launching Session Hybrid on Wednesday, 13 January 2027
 
 <a class="button primary" data-icon="rocket-launch">REGISTER</a>
 
-<br>
+**Registrations open soon.**<br>
 {% endhint %}
 
 {% hint style="info" %}
@@ -132,14 +142,15 @@ Registered candidates will also be updated via email.
 {% endcolumn %}
 
 {% column width="58.33333333333333%" %}
-<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td>Olaf Kolkman</td><td>Principal - Internet Technology, Policy, and Advocacy</td><td><em>Internet Society</em></td><td><a href="../../../../.gitbook/assets/Grayscaleimage79051.png">Grayscaleimage79051.png</a></td></tr><tr><td>Jean F. Queralt</td><td>Founder &#x26; CEO</td><td><em>The IO Foundation</em></td><td><a href="../../../../.gitbook/assets/[TIOF] Avatar.png">[TIOF] Avatar.png</a></td></tr><tr><td>Irena Gunawan</td><td>Associate</td><td><em>The IO Foundation</em></td><td><a href="../../../../.gitbook/assets/Irena Gunawan.png">Irena Gunawan.png</a></td></tr><tr><td>Pavel Farhan</td><td>Associate</td><td><em>The IO Foundation</em></td><td><a href="../../../../.gitbook/assets/Pavel Farhan.png">Pavel Farhan.png</a></td></tr><tr><td>Yug Desai</td><td>Associate</td><td><em>The IO Foundation</em></td><td><a href="../../../../.gitbook/assets/yug Desai.png">yug Desai.png</a></td></tr><tr><td><strong>MORE TO COME!</strong></td><td></td><td></td><td><a href="../../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Card More Speakers XXX v1.0.png">[TIOF] Comms [P] 0000-00-00 TIOF Card More Speakers XXX v1.0.png</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td>Jean F. Queralt</td><td>Founder &#x26; CEO</td><td><em>The IO Foundation</em></td><td><a href="../../../../.gitbook/assets/[TIOF] Avatar.png">[TIOF] Avatar.png</a></td></tr><tr><td>Irena Gunawan</td><td>Associate</td><td><em>The IO Foundation</em></td><td><a href="../../../../.gitbook/assets/Irena Gunawan.png">Irena Gunawan.png</a></td></tr><tr><td>Pavel Farhan</td><td>Associate</td><td><em>The IO Foundation</em></td><td><a href="../../../../.gitbook/assets/Pavel Farhan.png">Pavel Farhan.png</a></td></tr><tr><td>Yug Desai</td><td>Associate</td><td><em>The IO Foundation</em></td><td><a href="../../../../.gitbook/assets/yug Desai.png">yug Desai.png</a></td></tr><tr><td><strong>MORE TO COME!</strong></td><td></td><td></td><td><a href="../../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Card More Speakers XXX v1.0.png">[TIOF] Comms [P] 0000-00-00 TIOF Card More Speakers XXX v1.0.png</a></td></tr></tbody></table>
 {% endcolumn %}
 {% endcolumns %}
 
 {% hint style="warning" %}
 ## LIMITED SPOTS
 
-**APPLY BY: WEDNESDAY, 6TH JANUARY 2027 23:59 (UTC+00)**   <a href="https://short.theiofoundation.org/TIOF-TU-Fellowship-IETF-128-registration" class="button primary" data-icon="tickets">APPLY NOW</a>
+**TECHUP COMMUNITY**\
+**APPLY BY: WEDNESDAY, 6TH JANUARY 2027 23:59 (UTC+00)**
 {% endhint %}
 
 ## **Terms of Reference**
@@ -258,11 +269,9 @@ The above list of items will be explained in full during the Launching Session.
 
 {% stepper %}
 {% step %}
-**07/12/2027:  Opening of applications for Argos Clubs Members (ACMs)**\
-**WHAT IS AN ARGOS CLUB?**
+**07/12/2027:  Opening of applications for TechUp Community Members (TCMs)**
 
-Submit your interest! Make sure to read the [Requirements](tiof-tu-fellowship-ietf-128-contributor-track.md#requirements) and understand the [Responsibilities](tiof-tu-fellowship-ietf-128-contributor-track.md#responsibilities).\
-<a href="https://short.theiofoundation.org/TIOF-TU-Fellowship-IETF-128-registration" class="button primary" data-icon="tickets">APPLY NOW</a>
+Submit your interest! Make sure to read the [Requirements](tiof-tu-fellowship-ietf-128-contributor-track.md#requirements) and understand the [Responsibilities](tiof-tu-fellowship-ietf-128-contributor-track.md#responsibilities).<br>
 {% endstep %}
 
 {% step %}
@@ -335,7 +344,8 @@ Fellows who have successfully completed the [Fellowship Requirements](tiof-tu-fe
 {% hint style="warning" %}
 ## LIMITED SPOTS
 
-**APPLY BY: WEDNESDAY, 6TH JANUARY 2027 23:59 (UTC+00)**   <a href="https://short.theiofoundation.org/TIOF-TU-Fellowship-IETF-128-registration" class="button primary" data-icon="tickets">APPLY  NOW</a>
+**TECHUP COMMUNITY**\
+**APPLY BY: WEDNESDAY, 6TH JANUARY 2027 23:59 (UTC+00)**
 {% endhint %}
 
 ## Cohort
