@@ -71,7 +71,9 @@ Submit your application through your TechUp Community Account (TCA) Dashboard.<b
 {% endhint %}
 
 {% hint style="warning" %}
-## **SUBMISSION DEADLINE**
+**TECHUP COMMUNITY**\
+**SUBMISSION DEADLINE**
+-----------------------
 
 **WEDNESDAY, 06TH JANUARY**\
 **2027 - 23:59 (UTC+00)**<br>
