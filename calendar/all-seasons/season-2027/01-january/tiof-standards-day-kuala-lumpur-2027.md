@@ -35,7 +35,7 @@ layout:
 {% column width="58.333333333333336%" %}
 ## About
 
-Technical standards decide how the technology we use every day works and who gets a say in it. Standards Day Kuala Lumpur 2027 brings the organizations that write them (IETF, IRTF, ICANN, ITU-T and ISOC) together with Malaysia's MTSFB for one day, two months before [IETF 128](../03-march/ietf-ietf-128 "relative-link") comes to Kuala Lumpur. Academia, industry, government and the local tech community will learn how these organizations work and how to take part in them. The day also hosts the launch of the TIOF Fellowships for IETF 128.
+Technical standards decide how the technology we use every day works and who gets a say in it. Standards Day Kuala Lumpur 2027 brings the organizations that write them (IETF, IRTF, ICANN, ITU-T and ISOC) together with Malaysia's MTSFB for one day, two months before [IETF 128](../03-march/ietf-ietf-128.md) comes to Kuala Lumpur. Academia, industry, government and the local tech community will learn how these organizations work and how to take part in them. The day also hosts the launch of the TIOF Fellowships for IETF 128.
 
 ## Who should attend
 
@@ -75,7 +75,7 @@ Breakfast, lunch and networking F\&B included.
 {% hint style="info" %}
 ## RELATED EVENT
 
-[**\[#IETF\] IETF 128**](../03-march/ietf-ietf-128 "relative-link")
+[**\[#IETF\] IETF 128**](../03-march/ietf-ietf-128.md)
 {% endhint %}
 {% endcolumn %}
 {% endcolumns %}
@@ -230,8 +230,8 @@ Argos Clubs are university-based technology clubs, part of The IO Foundation's T
 | 18 to 29 Jan    | [ITU-T Study Group 17 (Security)](https://www.itu.int/en/ITU-T/studygroups/com17/Pages/default.aspx)                                             | Geneva                                           |
 | 24 Feb to 4 Mar | [APRICOT 2027 and APNIC 63](https://2027.apricot.net/)                                                                                           | Hong Kong SAR                                    |
 | 5 to 7 Mar      | 19th APNG Camp                                                                                                                                   | To be confirmed                                  |
-| 5 Mar           | [\[#TIOF\] Training Bytes 2027-03-05 Kuala Lumpur](../03-march/tiof-training-bytes-2027-03-05-kuala-lumpur "relative-link")                      | Kuala Lumpur                                     |
-| 6 to 12 Mar     | [IETF 128](../03-march/ietf-ietf-128 "relative-link") (Hackathon 6 to 7 Mar, meeting 8 to 12 Mar)                                                | Kuala Lumpur Convention Centre                   |
+| 5 Mar           | [\[#TIOF\] Training Bytes 2027-03-05 Kuala Lumpur](../03-march/tiof-training-bytes-2027-03-05-kuala-lumpur.md)                                   | Kuala Lumpur                                     |
+| 6 to 12 Mar     | [IETF 128](../03-march/ietf-ietf-128.md) (Hackathon 6 to 7 Mar, meeting 8 to 12 Mar)                                                             | Kuala Lumpur Convention Centre                   |
 | 13 to 18 Mar    | [ICANN88 Community Forum](https://www.icann.org/en/engagement-calendar/details/icann88-lisbon-community-forum-2027-03-13)                        | Lisbon                                           |
 | 14 to 17 Jun    | [ICANN89 Policy Forum](https://www.icann.org/en/engagement-calendar/details/icann89-vancouver-policy-forum-2027-06-14)                           | Vancouver                                        |
 | 23 Jun          | [MYNOG 2027](https://www.mynog.org/)                                                                                                             | CCEC @ The Vertical, Bangsar South, Kuala Lumpur |
@@ -258,7 +258,41 @@ Breakfast, lunch and networking F\&B included.
 
 ## Share this opportunity
 
-Help spread the word about Standards Day Kuala Lumpur 2027.
+Help spread the word about Standards Day Kuala Lumpur 2027. Share the posts below.
+
+{% columns %}
+{% column %}
+{% hint style="info" icon="x-twitter" %}
+**X**
+
+<a href="https://x.com/TheIOFoundation/status/2132414548464357713" class="button primary" data-icon="arrow-up-right-from-square">Open the post</a>
+{% endhint %}
+{% endcolumn %}
+
+{% column %}
+{% hint style="info" icon="linkedin" %}
+**LinkedIn**
+
+<a href="https://www.linkedin.com/feed/update/urn:li:share:7538185283968856064/?actorCompanyId=8703611" class="button primary" data-icon="arrow-up-right-from-square">Open the post</a>
+{% endhint %}
+{% endcolumn %}
+
+{% column %}
+{% hint style="info" icon="facebook" %}
+**Facebook**
+
+Link to follow.
+{% endhint %}
+{% endcolumn %}
+
+{% column %}
+{% hint style="info" icon="instagram" %}
+**Instagram**
+
+Link to follow.
+{% endhint %}
+{% endcolumn %}
+{% endcolumns %}
 
 Here's a suggested text:
 
