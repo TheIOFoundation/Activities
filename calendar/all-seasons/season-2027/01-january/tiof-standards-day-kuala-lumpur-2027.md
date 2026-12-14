@@ -37,7 +37,7 @@ layout:
 {% column width="58.333333333333336%" %}
 ## About
 
-Technical standards decide how the technology we use every day works and who gets a say in it. Standards Day Kuala Lumpur 2027 brings the organizations that write them (IETF, IRTF, ICANN, ITU-T and ISOC) together with Malaysia's MTSFB for one day, two months before [IETF 128](../03-march/ietf-ietf-128.md) comes to Kuala Lumpur. Academia, industry, government and the local tech community will learn how these organizations work and how to take part in them. The day also hosts the launch of the TIOF Fellowships for IETF 128.
+Technical standards decide how the technology we use every day works and who gets a say in it. Standards Day Kuala Lumpur 2027 brings the organizations that write them (IETF, IRTF, ICANN, ITU-T and ISOC) together with Malaysia's MTSFB for one day, two months before [IETF 128](../03-march/ietf-ietf-128 "relative-link") comes to Kuala Lumpur. Academia, industry, government and the local tech community will learn how these organizations work and how to take part in them. The day also hosts the launch of the TIOF Fellowships for IETF 128.
 
 ## Who should attend
 
@@ -46,7 +46,6 @@ Technical standards decide how the technology we use every day works and who get
 * **Tech companies of any kind and size, with their engineers and managers:** take part in the standards their products depend on. Companies paying the HRDCorp levy can also train their staff at no extra cost.
 * **Public agencies and MTSFB Working Group members:** connect national standardization with the global SDOs.
 * **The local tech community, partners and sponsors:** meet the people behind the standards ahead of IETF 128.
-* **Universities across Southeast Asia:** join online.
 
 No prior experience with standards needed.
 {% endcolumn %}
@@ -60,7 +59,7 @@ No prior experience with standards needed.
 **WEDNESDAY, 13TH JANUARY 2027**\
 **09:00 TO 17:00 (UTC+08)**
 
-Co-labs The Starling+, Petaling Jaya and online
+Co-labs The Starling+, Petaling Jaya
 {% endhint %}
 
 {% hint style="warning" %}
@@ -72,13 +71,13 @@ Co-labs The Starling+, Petaling Jaya and online
 {% hint style="success" %}
 ## FREE ENTRY
 
-In person or online, both through Airmeet.
+Breakfast, lunch and networking F\&B included.
 {% endhint %}
 
 {% hint style="info" %}
 ## RELATED EVENT
 
-[**\[#IETF\] IETF 128**](../03-march/ietf-ietf-128.md)
+[**\[#IETF\] IETF 128**](../03-march/ietf-ietf-128 "relative-link")
 {% endhint %}
 {% endcolumn %}
 {% endcolumns %}
@@ -92,7 +91,11 @@ In person or online, both through Airmeet.
 
 ## Agenda
 
-All times are UTC+08. Speakers are added as they confirm.
+All times are UTC+08.
+
+{% hint style="info" %}
+This agenda is provisional. The final speakers will be confirmed soon.
+{% endhint %}
 
 {% stepper %}
 {% step %}
@@ -209,7 +212,7 @@ With light F\&B.
 
 The TIOF Fellowships for IETF 128 (Contributor Track) open on the day. Applications close on **24 January 2027, 23:59 (UTC+00)**.
 
-<a href="tiof-tu-fellowship-ietf-128-contributor-track.md" class="button primary" data-icon="people-pants">CONTRIBUTOR TRACK</a>
+<a class="button primary" data-icon="people-pants">CONTRIBUTOR TRACK</a>
 {% endhint %}
 
 {% hint style="success" %}
@@ -229,8 +232,8 @@ Argos Clubs are university-based technology clubs, part of The IO Foundation's T
 | 18 to 29 Jan    | [ITU-T Study Group 17 (Security)](https://www.itu.int/en/ITU-T/studygroups/com17/Pages/default.aspx)                                             | Geneva                                           |
 | 24 Feb to 4 Mar | [APRICOT 2027 and APNIC 63](https://2027.apricot.net/)                                                                                           | Hong Kong SAR                                    |
 | 5 to 7 Mar      | 19th APNG Camp                                                                                                                                   | To be confirmed                                  |
-| 5 Mar           | [\[#TIOF\] Training Bytes 2027-03-05 Kuala Lumpur](../03-march/tiof-training-bytes-2027-03-05-kuala-lumpur.md)                                   | Kuala Lumpur                                     |
-| 6 to 12 Mar     | [IETF 128](../03-march/ietf-ietf-128.md) (Hackathon 6 to 7 Mar, meeting 8 to 12 Mar)                                                             | Kuala Lumpur Convention Centre                   |
+| 5 Mar           | [\[#TIOF\] Training Bytes 2027-03-05 Kuala Lumpur](../03-march/tiof-training-bytes-2027-03-05-kuala-lumpur "relative-link")                      | Kuala Lumpur                                     |
+| 6 to 12 Mar     | [IETF 128](../03-march/ietf-ietf-128 "relative-link") (Hackathon 6 to 7 Mar, meeting 8 to 12 Mar)                                                | Kuala Lumpur Convention Centre                   |
 | 13 to 18 Mar    | [ICANN88 Community Forum](https://www.icann.org/en/engagement-calendar/details/icann88-lisbon-community-forum-2027-03-13)                        | Lisbon                                           |
 | 14 to 17 Jun    | [ICANN89 Policy Forum](https://www.icann.org/en/engagement-calendar/details/icann89-vancouver-policy-forum-2027-06-14)                           | Vancouver                                        |
 | 23 Jun          | [MYNOG 2027](https://www.mynog.org/)                                                                                                             | CCEC @ The Vertical, Bangsar South, Kuala Lumpur |
@@ -244,7 +247,7 @@ ICANN meetings are free and open to everyone, in person or remotely. IETF meetin
 
 ## How to attend
 
-In person or online, both through Airmeet. RSVP closes on **Tuesday 12 January 2027**. Your RSVP also gives access to the TechUp Community online. Argos Club members are invited directly.
+RSVP closes on **Tuesday 12 January 2027**. Your RSVP also gives access to the TechUp Community online. Argos Club members are invited directly.
 
 <p align="center"><a href="https://short.theiofoundation.org/TIOF-Standard-Day-2027-01-13-Registration" class="button primary" data-icon="tickets">RSVP</a></p>
 
@@ -265,7 +268,7 @@ Here's a suggested text:
 ```
 ⚡ Join @TheIOFoundation at Standards Day Kuala Lumpur 2027: academia, industry and talent in the rooms where tech is decided. Meet IETF, IRTF, ICANN, ITU-T, ISOC and MTSFB ahead of #IETF128.
 
-📅 Wednesday 13 January 2027, 09:00 to 17:00 (UTC+08), Petaling Jaya and online
+📅 Wednesday 13 January 2027, 09:00 to 17:00 (UTC+08), Petaling Jaya
 
 🎫 Free entry. RSVP by 12 January 2027
 
@@ -280,15 +283,7 @@ https://discover.theiofoundation.org/activities/calendar/all-seasons/season-2027
 
 <summary>Is it free?</summary>
 
-Yes. Entry is free, in person and online.
-
-</details>
-
-<details>
-
-<summary>Can I join online?</summary>
-
-Yes. RSVP and follow the day online on Airmeet.
+Yes. Entry is free.
 
 </details>
 
