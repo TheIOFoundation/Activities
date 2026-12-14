@@ -1,9 +1,7 @@
 ---
 description: Bringing academia, industry and talent to the rooms where tech is decided
 icon: calendar-circle-user
-cover: >-
-  ../../../../.gitbook/assets/[#TIOF] Comms [P] XXXX-XX-XX [#TIOF] TU Fellowship
-  APRICOT 2026 - Gitbook Hero XXX v1.0.png
+cover: ../../../../.gitbook/assets/image (1).jpg
 coverY: 0
 layout:
   width: default
