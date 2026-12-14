@@ -130,13 +130,13 @@ Speaker to be announced.
 {% step %}
 **11:15 to 12:00: Intro to the IRTF and its value for academia**
 
-Speaker to be announced.
+Dirk Kutscher (IRTF Chair)
 {% endstep %}
 
 {% step %}
 **12:00 to 12:30: Malaysian standardization and MTSFB**
 
-Speaker to be announced.
+Normarinee Mohd Nor (MTSFB, Chief Executive Officer)
 {% endstep %}
 
 {% step %}
@@ -146,13 +146,13 @@ Speaker to be announced.
 {% step %}
 **13:20 to 13:50: Intro to ICANN and its importance to industry**
 
-Speaker to be announced.
+Samiran Gupta (ICANN, Vice President, Government and IGO Engagement, Asia-Pacific)
 {% endstep %}
 
 {% step %}
 **13:50 to 14:35: Intro to ITU-T: Study Group 17 and the Agentic AI group**
 
-Speaker to be announced.
+Arnaud Taddei (ITU-T Study Group 17, Chair)
 {% endstep %}
 
 {% step %}
@@ -160,7 +160,7 @@ Speaker to be announced.
 
 How ISOC protects the Internet globally and helps these organizations work together.
 
-Speaker to be announced.
+Adrian Wan (Internet Society, Director, Policy and Advocacy)
 {% endstep %}
 
 {% step %}
@@ -174,7 +174,7 @@ Jean F. Queralt (The IO Foundation, Founder and CEO)
 {% step %}
 **15:15 to 15:30: Introduction to Argos Clubs**
 
-Argos Club Presidents.
+Ekahadi Tedja (President of the Argos Club @ Pradita)
 {% endstep %}
 
 {% step %}
@@ -189,6 +189,8 @@ Jean F. Queralt (The IO Foundation, Founder and CEO)
 **15:50 to 16:00: What's coming up in 2027**
 
 The 19th APNG Camp, IETF 128 week and the 2027 meetings of the organizations on stage (see [below](tiof-standards-day-kuala-lumpur-2027.md#whats-coming-up-in-2027)).
+
+Pavel Farhan (APNG, TIOF Associate) for the APNG Camp. Jean F. Queralt (The IO Foundation, Founder and CEO) for the rest.
 {% endstep %}
 
 {% step %}
@@ -200,7 +202,7 @@ With light F\&B.
 
 ## Speakers
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>Jean F. Queralt</strong></td><td>Founder and CEO</td><td><em>The IO Foundation</em></td></tr><tr><td><strong>MORE TO COME!</strong></td><td>Speakers from IETF, IRTF, ICANN, ITU-T, ISOC and MTSFB will be announced here as they confirm.</td><td></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>Jean F. Queralt</strong></td><td>Founder and CEO</td><td><em>The IO Foundation</em></td></tr><tr><td><strong>Dirk Kutscher</strong></td><td>IRTF Chair</td><td><em>Internet Research Task Force</em></td></tr><tr><td><strong>Normarinee Mohd Nor</strong></td><td>Chief Executive Officer</td><td><em>MTSFB</em></td></tr><tr><td><strong>Samiran Gupta</strong></td><td>Vice President, Government and IGO Engagement, Asia-Pacific</td><td><em>ICANN</em></td></tr><tr><td><strong>Arnaud Taddei</strong></td><td>Chair, Study Group 17</td><td><em>ITU-T</em></td></tr><tr><td><strong>Adrian Wan</strong></td><td>Director, Policy and Advocacy</td><td><em>Internet Society</em></td></tr><tr><td><strong>Ekahadi Tedja</strong></td><td>President of the Argos Club @ Pradita</td><td><em>The IO Foundation</em></td></tr><tr><td><strong>Pavel Farhan</strong></td><td>TIOF Associate</td><td><em>APNG</em></td></tr><tr><td><strong>MORE TO COME!</strong></td><td>More speakers, including from the IETF, will be announced here as they confirm.</td><td></td></tr></tbody></table>
 
 {% hint style="info" %}
 ## TIOF FELLOWSHIPS FOR IETF 128
