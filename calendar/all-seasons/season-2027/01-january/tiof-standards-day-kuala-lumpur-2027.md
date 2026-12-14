@@ -52,7 +52,7 @@ No prior experience with standards needed.
 {% endcolumn %}
 
 {% column width="41.666666666666664%" %}
-<p align="center"><a class="button primary" data-icon="tickets">REGISTER</a></p>
+<p align="center"><a href="https://short.theiofoundation.org/TIOF-Standard-Day-2027-01-13-Registration" class="button primary" data-icon="tickets">RSVP</a></p>
 
 {% hint style="info" %}
 ## WHEN AND WHERE
@@ -64,7 +64,7 @@ Co-labs The Starling+, Petaling Jaya and online
 {% endhint %}
 
 {% hint style="warning" %}
-## REGISTRATION CLOSES
+## RSVP CLOSES
 
 **TUESDAY, 12TH JANUARY 2027**
 {% endhint %}
@@ -242,9 +242,9 @@ ICANN meetings are free and open to everyone, in person or remotely. IETF meetin
 
 ## How to attend
 
-In person or online, both through Airmeet. Registration closes on **Tuesday 12 January 2027**. Registering also gives access to the TechUp Community online. Argos Club members are invited directly.
+In person or online, both through Airmeet. RSVP closes on **Tuesday 12 January 2027**. Your RSVP also gives access to the TechUp Community online. Argos Club members are invited directly.
 
-<p align="center"><a class="button primary" data-icon="tickets">REGISTER</a></p>
+<p align="center"><a href="https://short.theiofoundation.org/TIOF-Standard-Day-2027-01-13-Registration" class="button primary" data-icon="tickets">RSVP</a></p>
 
 ## Venue
 
@@ -265,7 +265,7 @@ Here's a suggested text:
 
 📅 Wednesday 13 January 2027, 09:00 to 17:00 (UTC+08), Petaling Jaya and online
 
-🎫 Free entry. Register by 12 January 2027
+🎫 Free entry. RSVP by 12 January 2027
 
 More information:
 https://discover.theiofoundation.org/activities/calendar/all-seasons/season-2027/01-january/tiof-standards-day-kuala-lumpur-2027
@@ -286,7 +286,7 @@ Yes. Entry is free, in person and online.
 
 <summary>Can I join online?</summary>
 
-Yes. Register on Airmeet and follow the day online.
+Yes. RSVP and follow the day online on Airmeet.
 
 </details>
 
