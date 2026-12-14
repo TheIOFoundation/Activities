@@ -54,7 +54,7 @@ No prior experience with standards needed.
 {% column width="41.666666666666664%" %}
 <p align="center"><a href="https://short.theiofoundation.org/TIOF-Standard-Day-2027-01-13-Registration" class="button primary" data-icon="tickets">RSVP</a></p>
 
-{% hint style="info" %}
+{% hint style="info" icon="map-location-dot" %}
 ## WHEN AND WHERE
 
 **WEDNESDAY, 13TH JANUARY 2027**\
