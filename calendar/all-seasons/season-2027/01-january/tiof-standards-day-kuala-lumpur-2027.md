@@ -265,7 +265,7 @@ Help spread the word about Standards Day Kuala Lumpur 2027. Share the posts belo
 {% hint style="info" icon="x-twitter" %}
 **X**
 
-<a href="https://x.com/TheIOFoundation/status/2132421824982266299" class="button primary" data-icon="arrow-up-right-from-square">Open the post</a>
+<a href="https://x.com/TheIOFoundation/status/2132421824982266299" class="button primary small" data-icon="arrow-up-right-from-square">Visit</a>
 {% endhint %}
 {% endcolumn %}
 
@@ -273,7 +273,7 @@ Help spread the word about Standards Day Kuala Lumpur 2027. Share the posts belo
 {% hint style="info" icon="linkedin" %}
 **LinkedIn**
 
-<a href="https://www.linkedin.com/feed/update/urn:li:share:7538185283968856064/?actorCompanyId=8703611" class="button primary" data-icon="arrow-up-right-from-square">Open the post</a>
+<a href="https://www.linkedin.com/feed/update/urn:li:share:7538185283968856064/?actorCompanyId=8703611" class="button primary small" data-icon="arrow-up-right-from-square">Visit</a>
 {% endhint %}
 {% endcolumn %}
 
