@@ -225,7 +225,7 @@ By participating in this Fellowship, you will enjoy the following benefits:
 {% column %}
 * [x] Learn about how the Internet works at a practical, professional level directly from the global community that makes the Internet.
 * [x] Expand your career options.
-* [x] Transport to and from Shenzhen and accommodation
+* [x] Transport to and from Kuala Lumpur and accommodation for overseas fellows.
 * [x] Fellowship Workshops and onsite mentoring, including Preparation Sessions and Training Bytes (see [Timeline](tiof-tu-fellowship-ietf-128-contributor-track.md#timeline))\
   **Price:** USD  2000 **`Ticket waived`**
 * [x] Free access to the event:\
