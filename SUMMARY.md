@@ -51,6 +51,7 @@
     * [01 - January](calendar/all-seasons/season-2027/01-january/README.md)
       * [\[#TIOF\] TU Fellowship IETF 128 - Contributor Track](calendar/all-seasons/season-2027/01-january/tiof-tu-fellowship-ietf-128-contributor-track.md)
       * [\[#TIOF\] Standards Day Kuala Lumpur 2027](calendar/all-seasons/season-2027/01-january/tiof-standards-day-kuala-lumpur-2027.md)
+      * [\[#TIOF\] TU Fellowship IETF 128 - NOC Track](calendar/all-seasons/season-2027/01-january/tiof-tu-fellowship-ietf-128-noc-track.md)
     * [02 - February](calendar/all-seasons/season-2027/02-february.md)
     * [03 - March](calendar/all-seasons/season-2027/03-march/README.md)
       * [\[#IETF\] IETF 128](calendar/all-seasons/season-2027/03-march/ietf-ietf-128.md)
@@ -295,5 +296,9 @@
     * [12 - December](calendar/all-seasons/season-2018/12-december.md)
 
 ## NOTICE
+
+```yaml
+hidden: true
+```
 
 * [Section Under Maintenance](notice/section-under-maintenance.md)
