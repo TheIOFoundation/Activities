@@ -33,8 +33,6 @@ layout:
 
 # \[#TIOF] TU Fellowship IETF 128 - NOC Track
 
-
-
 {% columns %}
 {% column width="58.333333333333336%" %}
 ## About
@@ -101,7 +99,7 @@ Active Argos Club members and students nominated by the invited Malaysian univer
 
 ## At a glance
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-network-wired" style="color:$primary;">:network-wired:</i></h3></td><td><strong>The NOC Track</strong></td><td>Hands-on work with the IETF Network Operations Center</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#about">#about</a></td></tr><tr><td><h3><i class="fa-location-dot" style="color:$primary;">:location-dot:</i></h3></td><td><strong>Where and when</strong></td><td>Kuala Lumpur in person, 1 to 14 March 2027, with weekly online calls from 2 January</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#timeline">#timeline</a></td></tr><tr><td><h3><i class="fa-users" style="color:$primary;">:users:</i></h3></td><td><strong>Seats</strong></td><td>3: Argos Club India, Argos Clubs Indonesia and one invited Malaysian university</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#seats-and-routes">#seats-and-routes</a></td></tr><tr><td><h3><i class="fa-circle-check" style="color:$primary;">:circle-check:</i></h3></td><td><strong>What is covered</strong></td><td>Flights, shared accommodation, insurance and airport transfers</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#what-is-covered">#what-is-covered</a></td></tr><tr><td><h3><i class="fa-list-check" style="color:$primary;">:list-check:</i></h3></td><td><strong>What we ask</strong></td><td>In person for the whole period, weekly calls, daily check-ins and public commitments</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#terms-of-reference">#terms-of-reference</a></td></tr><tr><td><h3><i class="fa-calendar-days" style="color:$primary;">:calendar-days:</i></h3></td><td><strong>Apply by</strong></td><td>Thursday 24 December 2026, 23:59 (UTC+00)</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#how-to-apply">#how-to-apply</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-network-wired" style="color:$primary;">:network-wired:</i></h3></td><td><strong>The NOC Track</strong></td><td>Hands-on work with the IETF Network Operations Center</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#about">#about</a></td></tr><tr><td><h3><i class="fa-location-dot" style="color:$primary;">:location-dot:</i></h3></td><td><strong>Where and when</strong></td><td>Kuala Lumpur in person, 1 to 14 March 2027, with weekly online calls from 2 January</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#timeline">#timeline</a></td></tr><tr><td><h3><i class="fa-users" style="color:$primary;">:users:</i></h3></td><td><strong>Seats</strong></td><td>3: Argos Club India, Argos Clubs Indonesia and one seat for the invited Malaysian universities</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#seats-and-routes">#seats-and-routes</a></td></tr><tr><td><h3><i class="fa-circle-check" style="color:$primary;">:circle-check:</i></h3></td><td><strong>What is covered</strong></td><td>Flights, shared accommodation, insurance and airport transfers</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#what-is-covered">#what-is-covered</a></td></tr><tr><td><h3><i class="fa-list-check" style="color:$primary;">:list-check:</i></h3></td><td><strong>What we ask</strong></td><td>In person for the whole period, weekly calls, daily check-ins and public commitments</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#terms-of-reference">#terms-of-reference</a></td></tr><tr><td><h3><i class="fa-calendar-days" style="color:$primary;">:calendar-days:</i></h3></td><td><strong>Apply by</strong></td><td>Thursday 24 December 2026, 23:59 (UTC+00)</td><td><a href="tiof-tu-fellowship-ietf-128-noc-track.md#how-to-apply">#how-to-apply</a></td></tr></tbody></table>
 
 ## Seats and routes
 
@@ -168,7 +166,7 @@ Every Fellow shall deliver the following:
 
 TIOF pays directly so Fellows carry no upfront cost.
 
-<table data-search="false"><thead><tr><th>Item</th><th>Covered</th><th>Notes</th></tr></thead><tbody><tr><td>Flights</td><td>Yes</td><td>For Fellows who travel. Choose-and-book is arranged by TIOF after visas are settled.</td></tr><tr><td>Accommodation</td><td>Yes</td><td>One shared home for all Fellows from 1st to 14th March 2027, including the Fellow who lives in Malaysia. The venue is within walking distance.</td></tr><tr><td>Travel insurance</td><td>Yes</td><td>For Fellows who travel.</td></tr><tr><td>Airport transfers</td><td>Yes</td><td>To and from the applicable airports.</td></tr><tr><td>Visa</td><td>As applicable</td><td>TIOF will guide you through the visa and the IETF Letter of Invitation when applicable.</td></tr><tr><td>IETF registration</td><td>Expected</td><td>A fee waiver will be communicated to proceed with the registration.</td></tr><tr><td>Meals</td><td>No</td><td>Fellows are expected to handle their meals. Do note that the IETF meeting typically provides some kind of meals. The accommodation is equiped with a kitchen.</td></tr><tr><td>Per diem</td><td>No</td><td>This Fellowship does not include a per diem.</td></tr><tr><td>Transport to the venue</td><td>Not needed</td><td>The venue is within walking distance from the accommodation.</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>Item</th><th>Covered</th><th>Notes</th></tr></thead><tbody><tr><td>Flights</td><td>Yes</td><td>For Fellows who travel. TIOF books the flights once the visas are settled.</td></tr><tr><td>Accommodation</td><td>Yes</td><td>One shared home for all Fellows from 1st to 14th March 2027, including the Fellow who lives in Malaysia. The venue is within walking distance.</td></tr><tr><td>Travel insurance</td><td>Yes</td><td>For Fellows who travel.</td></tr><tr><td>Airport transfers</td><td>Yes</td><td>To and from the applicable airports.</td></tr><tr><td>Visa</td><td>As applicable</td><td>TIOF will guide you through the visa and the IETF Letter of Invitation when applicable.</td></tr><tr><td>IETF registration</td><td>Expected</td><td>A fee waiver will be communicated to proceed with the registration.</td></tr><tr><td>Meals</td><td>No</td><td>Fellows are expected to handle their meals. Do note that the IETF meeting typically provides some kind of meals. The accommodation is equipped with a kitchen.</td></tr><tr><td>Per diem</td><td>No</td><td>This Fellowship does not include a per diem.</td></tr><tr><td>Transport to the venue</td><td>Not needed</td><td>The venue is within walking distance from the accommodation.</td></tr></tbody></table>
 
 ## Benefits
 
@@ -181,7 +179,7 @@ TIOF pays directly so Fellows carry no upfront cost.
 
 {% hint style="info" %}
 * **Argos Clubs:** open the tile "\[#TIOF] TechUp Fellowship IETF 128 - NOC Track" in your TCA Dashboard. The form opens prefilled.
-* &#x20;**Eligible students of Malaysian universities:** your Person in Charge will share the registration link.
+* **Eligible students of Malaysian universities:** your Person in Charge will share the registration link.
 {% endhint %}
 
 {% hint style="warning" %}
@@ -199,9 +197,9 @@ Applications are checked first against the requirements above. Candidates who me
 
 {% stepper %}
 {% step %}
-**20/12/2026: opening of applications**
+**20/12/2026: Opening of applications**
 
-Applications will not be accepted beyond this date (UTC+00).
+Argos Clubs: submit your application from the tile in your TCA Dashboard. Make sure to read the [Requirements](tiof-tu-fellowship-ietf-128-noc-track.md#requirements) and understand the [Responsibilities](tiof-tu-fellowship-ietf-128-noc-track.md#responsibilities).
 {% endstep %}
 
 {% step %}
@@ -237,19 +235,37 @@ Run by the IETF NOC, every week until the meeting.
 {% step %}
 **01/03/2027 to 14/03/2027: In Kuala Lumpur**
 
-In person for the whole period, with the IETF NOC. The meeting itself runs from 6th to 12th March 2027. All fellows will reside in a common accommudation at walking distance from the IETF 128 venue.
+In person for the whole period, with the IETF NOC. The meeting itself runs from 6th to 12th March 2027. All Fellows will reside in a common accommodation at walking distance from the IETF 128 venue.
 {% endstep %}
 
 {% step %}
-**Within 14 days after the meeting: Write-up**
+**20/03/2027: Submission of the Fellowship Report**
 
-Public write-up and post-event report.
+Submit your post-event report for evaluation.
 {% endstep %}
 
 {% step %}
-**Within 30 days after the meeting: Sharing session**
+**26/03/2027: Public write-up**
 
-Share what you learned with your Argos Club or university.
+Publish your write-up on TIOF channels (within 14 days after the meeting).
+{% endstep %}
+
+{% step %}
+**27/03/2027: Review call**
+
+The cohort meets online with TIOF to discuss feedback and explore next steps and opportunities.
+{% endstep %}
+
+{% step %}
+**10/04/2027: Issuing of digital certificates**
+
+Fellows who have successfully completed the [Requirements](tiof-tu-fellowship-ietf-128-noc-track.md#requirements) receive a digital certificate as proof of completion.
+{% endstep %}
+
+{% step %}
+**By 11/04/2027: Sharing session**
+
+Share what you learned with your Argos Club or university (within 30 days after the meeting).
 {% endstep %}
 {% endstepper %}
 
